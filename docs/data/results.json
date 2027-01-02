@@ -3678,5 +3678,45 @@
     "resource": "github.com",
     "status": "Up",
     "timestamp": "2027-01-01T23:23:26.054105-05:00"
+  },
+  {
+    "resource": "www.uff.ufl.edu",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:12.996367-05:00"
+  },
+  {
+    "resource": "UFL-ADVANCEMENT.snowflakecomputing.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:13.356734-05:00"
+  },
+  {
+    "resource": "ufadvancement.quickbase.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:13.864058-05:00"
+  },
+  {
+    "resource": "my.ufl.edu",
+    "status": "Down",
+    "timestamp": "2027-01-02T06:53:14.543137-05:00"
+  },
+  {
+    "resource": "sharepoint.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:15.478564-05:00"
+  },
+  {
+    "resource": "outlook.office365.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:15.609056-05:00"
+  },
+  {
+    "resource": "google.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:15.791219-05:00"
+  },
+  {
+    "resource": "github.com",
+    "status": "Up",
+    "timestamp": "2027-01-02T06:53:15.979491-05:00"
   }
 ]
